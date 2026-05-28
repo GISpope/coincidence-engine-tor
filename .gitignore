@@ -1,0 +1,10 @@
+# Large pipeline artifacts — generated locally, not needed by the app
+coincidence_engine.duckdb
+candidate_coincidences.csv
+pybaseball_cache/
+__pycache__/
+*.pyc
+
+# App reads these — commit them:
+# scored_moments.json
+# creative_briefs.json
